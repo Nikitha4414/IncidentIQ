@@ -1,0 +1,242 @@
+2026-12-12T14:00:15.330Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=1409
+2026-12-12T14:00:34.961Z | INFO | order-service | Order created order_id=ORD-2679 user=shopper44@example.com status=CONFIRMED
+2026-12-12T14:01:05.216Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-719176
+2026-12-12T14:01:35.572Z | INFO | order-service | Order created order_id=ORD-9279 user=shopper39@example.com status=CONFIRMED
+2026-12-12T14:02:10.220Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T14:02:28.763Z | INFO | order-service | Order created order_id=ORD-9928 user=shopper27@example.com status=CONFIRMED
+2026-12-12T14:03:06.952Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-452944
+2026-12-12T14:03:13.257Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=6574
+2026-12-12T14:04:24.610Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-865179
+2026-12-12T14:04:51.833Z | INFO | auth-service | Token verified for session_id=sess_53b7a3a6 role=customer latency=7ms
+2026-12-12T14:05:02.398Z | INFO | auth-service | Token verified for session_id=sess_21ce5dd2 role=customer latency=7ms
+2026-12-12T14:05:55.621Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-678856
+2026-12-12T14:06:14.822Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=5741
+2026-12-12T14:06:40.379Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-205907
+2026-12-12T14:07:10.525Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=2169
+2026-12-12T14:07:13.954Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-482554
+2026-12-12T14:08:24.594Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T14:08:53.583Z | INFO | auth-service | Token verified for session_id=sess_6304317f role=customer latency=7ms
+2026-12-12T14:09:02.349Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-913694
+2026-12-12T14:09:13.567Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-430776
+2026-12-12T14:10:08.664Z | INFO | inventory-service | Stock reservation committed sku=SKU-8517 qty=2 warehouse=us-east-1
+2026-12-12T14:10:31.248Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T14:11:08.492Z | INFO | inventory-service | Stock reservation committed sku=SKU-7543 qty=2 warehouse=us-east-1
+2026-12-12T14:11:37.295Z | INFO | order-service | Order created order_id=ORD-9830 user=shopper17@example.com status=CONFIRMED
+2026-12-12T14:12:38.713Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-260265
+2026-12-12T14:12:55.620Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T14:13:07.864Z | INFO | auth-service | Token verified for session_id=sess_c88139b9 role=customer latency=7ms
+2026-12-12T14:13:33.239Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-503457
+2026-12-12T14:14:00.984Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-407757
+2026-12-12T14:14:21.171Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=5371
+2026-12-12T14:15:11.382Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=5315
+2026-12-12T14:15:38.891Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T14:16:31.908Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-656116
+2026-12-12T14:16:34.974Z | INFO | order-service | Order created order_id=ORD-7126 user=shopper49@example.com status=CONFIRMED
+2026-12-12T14:17:03.524Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-217301
+2026-12-12T14:17:31.448Z | INFO | order-service | Order created order_id=ORD-2290 user=shopper6@example.com status=CONFIRMED
+2026-12-12T14:18:08.906Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-172574
+2026-12-12T14:18:55.619Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=3705
+2026-12-12T14:19:41.373Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=6107
+2026-12-12T14:19:46.940Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T14:20:15.102Z | INFO | auth-service | Token verified for session_id=sess_2efa2197 role=customer latency=7ms
+2026-12-12T14:20:35.389Z | INFO | order-service | Order created order_id=ORD-6539 user=shopper2@example.com status=CONFIRMED
+2026-12-12T14:21:02.843Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=4750
+2026-12-12T14:21:45.405Z | INFO | order-service | Order created order_id=ORD-4608 user=shopper1@example.com status=CONFIRMED
+2026-12-12T14:22:17.957Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-446479
+2026-12-12T14:22:39.701Z | ERROR | order-service | HikariPool-1 - Connection is not available, request timed out after 30339ms (pool exhausted active=50/50 waiting=39) req_id=req-307428
+2026-12-12T14:22:40.693Z | ERROR | inventory-service | HikariPool-1 - Connection is not available, request timed out after 30384ms (pool exhausted active=50/50 waiting=40) req_id=req-696856
+2026-12-12T14:22:46.775Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=4510
+2026-12-12T14:22:46.601Z | ERROR | order-service | HikariPool-1 - Connection is not available, request timed out after 30305ms (pool exhausted active=50/50 waiting=29) req_id=req-405407
+2026-12-12T14:22:50.986Z | ERROR | inventory-service | ERROR: deadlock detected while updating table inventory_reservations tx_id=tx_37235 conn=postgres://app_prod:SuperSecretDb99@10.24.8.12:5432/orders
+2026-12-12T14:23:04.252Z | ERROR | inventory-service | HikariPool-1 - Connection is not available, request timed out after 30119ms (pool exhausted active=50/50 waiting=23) req_id=req-841296
+2026-12-12T14:23:20.557Z | ERROR | order-service | ERROR: deadlock detected while updating table inventory_reservations tx_id=tx_67560 conn=postgres://app_prod:SuperSecretDb99@10.24.8.12:5432/orders
+2026-12-12T14:23:29.651Z | ERROR | order-service | HikariPool-1 - Connection is not available, request timed out after 30059ms (pool exhausted active=50/50 waiting=31) req_id=req-335729
+2026-12-12T14:23:30.595Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T14:23:42.453Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-526833
+2026-12-12T14:23:42.440Z | ERROR | order-service | HikariPool-1 - Connection is not available, request timed out after 30109ms (pool exhausted active=50/50 waiting=22) req_id=req-792509
+2026-12-12T14:24:07.665Z | ERROR | order-service | HikariPool-1 - Connection is not available, request timed out after 30081ms (pool exhausted active=50/50 waiting=21) req_id=req-282256
+2026-12-12T14:24:09.881Z | ERROR | order-service | HikariPool-1 - Connection is not available, request timed out after 30240ms (pool exhausted active=50/50 waiting=36) req_id=req-418862
+2026-12-12T14:24:20.656Z | ERROR | order-service | HikariPool-1 - Connection is not available, request timed out after 30360ms (pool exhausted active=50/50 waiting=41) req_id=req-576086
+2026-12-12T14:24:31.486Z | CRITICAL | postgres-primary | FATAL: remaining connection slots are reserved for non-replication superuser connections (max_connections=200)
+2026-12-12T14:24:43.566Z | ERROR | inventory-service | ERROR: deadlock detected while updating table inventory_reservations tx_id=tx_29528 conn=postgres://app_prod:SuperSecretDb99@10.24.8.12:5432/orders
+2026-12-12T14:24:46.429Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=2612
+2026-12-12T14:24:55.990Z | INFO | inventory-service | Stock reservation committed sku=SKU-7939 qty=2 warehouse=us-east-1
+2026-12-12T14:25:06.293Z | ERROR | order-service | ERROR: deadlock detected while updating table inventory_reservations tx_id=tx_40595 conn=postgres://app_prod:SuperSecretDb99@10.24.8.12:5432/orders
+2026-12-12T14:25:12.814Z | INFO | auth-service | Token verified for session_id=sess_410c0c00 role=customer latency=7ms
+2026-12-12T14:25:12.344Z | CRITICAL | order-service | FATAL: database circuit tripped; checkout writes halted for shard=us-east-a
+2026-12-12T14:25:17.685Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T14:25:19.492Z | ERROR | order-service | HikariPool-1 - Connection is not available, request timed out after 30424ms (pool exhausted active=50/50 waiting=18) req_id=req-174878
+2026-12-12T14:25:37.339Z | ERROR | inventory-service | HikariPool-1 - Connection is not available, request timed out after 30039ms (pool exhausted active=50/50 waiting=19) req_id=req-102805
+2026-12-12T14:26:05.976Z | ERROR | order-service | HikariPool-1 - Connection is not available, request timed out after 30085ms (pool exhausted active=50/50 waiting=39) req_id=req-422554
+2026-12-12T14:26:18.894Z | ERROR | inventory-service | HikariPool-1 - Connection is not available, request timed out after 30404ms (pool exhausted active=50/50 waiting=39) req_id=req-755420
+2026-12-12T14:26:28.520Z | ERROR | order-service | ERROR: deadlock detected while updating table inventory_reservations tx_id=tx_69048 conn=postgres://app_prod:SuperSecretDb99@10.24.8.12:5432/orders
+2026-12-12T14:26:34.144Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-677057
+2026-12-12T14:26:55.425Z | INFO | inventory-service | Stock reservation committed sku=SKU-2235 qty=2 warehouse=us-east-1
+2026-12-12T14:27:15.862Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-115474
+2026-12-12T14:27:55.584Z | INFO | order-service | Order created order_id=ORD-8956 user=shopper31@example.com status=CONFIRMED
+2026-12-12T14:28:24.822Z | INFO | inventory-service | Stock reservation committed sku=SKU-3697 qty=2 warehouse=us-east-1
+2026-12-12T14:28:44.930Z | INFO | auth-service | Token verified for session_id=sess_7c4a37ea role=customer latency=7ms
+2026-12-12T14:29:18.490Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=8973
+2026-12-12T14:29:20.495Z | INFO | order-service | Order created order_id=ORD-9883 user=shopper4@example.com status=CONFIRMED
+2026-12-12T14:30:54.779Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-152578
+2026-12-12T14:30:54.911Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T14:31:02.940Z | INFO | inventory-service | Stock reservation committed sku=SKU-5033 qty=2 warehouse=us-east-1
+2026-12-12T14:31:15.767Z | INFO | order-service | Order created order_id=ORD-2113 user=shopper44@example.com status=CONFIRMED
+2026-12-12T14:32:36.255Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T14:32:45.607Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T14:33:42.137Z | INFO | auth-service | Token verified for session_id=sess_31813d25 role=customer latency=7ms
+2026-12-12T14:33:48.229Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=8491
+2026-12-12T14:34:06.614Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-109767
+2026-12-12T14:34:08.704Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-663750
+2026-12-12T14:35:10.439Z | INFO | auth-service | Token verified for session_id=sess_58f4ef12 role=customer latency=7ms
+2026-12-12T14:35:39.990Z | INFO | inventory-service | Stock reservation committed sku=SKU-9900 qty=2 warehouse=us-east-1
+2026-12-12T14:36:07.202Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T14:36:52.995Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-785743
+2026-12-12T14:37:38.965Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-878480
+2026-12-12T14:37:40.550Z | INFO | order-service | Order created order_id=ORD-6617 user=shopper14@example.com status=CONFIRMED
+2026-12-12T14:38:00.202Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-196781
+2026-12-12T14:38:54.638Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-376807
+2026-12-12T14:39:07.567Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=8007
+2026-12-12T14:39:10.115Z | INFO | auth-service | Token verified for session_id=sess_530f801d role=customer latency=7ms
+2026-12-12T14:40:02.839Z | INFO | auth-service | Token verified for session_id=sess_30a04502 role=customer latency=7ms
+2026-12-12T14:40:53.247Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-824586
+2026-12-12T14:41:35.519Z | INFO | order-service | Order created order_id=ORD-2684 user=shopper23@example.com status=CONFIRMED
+2026-12-12T14:41:43.991Z | INFO | auth-service | Token verified for session_id=sess_45c7936c role=customer latency=7ms
+2026-12-12T14:42:10.770Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-526117
+2026-12-12T14:42:11.258Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-950155
+2026-12-12T14:43:44.176Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-360222
+2026-12-12T14:43:47.580Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=7745
+2026-12-12T14:44:12.900Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-501124
+2026-12-12T14:44:50.371Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-582662
+2026-12-12T14:45:12.446Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-338651
+2026-12-12T14:45:17.738Z | INFO | inventory-service | Stock reservation committed sku=SKU-5564 qty=2 warehouse=us-east-1
+2026-12-12T14:45:21.809Z | ERROR | checkout-api | 504 Gateway Timeout calling upstream payment-proxy after 10619ms CircuitBreaker 'payment-gateway' state=OPEN req_id=req-362529
+2026-12-12T14:45:38.507Z | ERROR | payment-proxy | 429 Too Many Requests from upstream payment-bridge api_key=sk-live998877665544332211 retry_after=30s trace_id=tr-557058
+2026-12-12T14:45:44.765Z | ERROR | api-gateway | 504 Gateway Timeout calling upstream payment-proxy after 10276ms CircuitBreaker 'payment-gateway' state=OPEN req_id=req-704238
+2026-12-12T14:45:45.182Z | ERROR | payment-proxy | 429 Too Many Requests from upstream payment-bridge api_key=sk-live998877665544332211 retry_after=30s trace_id=tr-522060
+2026-12-12T14:46:02.972Z | ERROR | payment-proxy | 429 Too Many Requests from upstream payment-bridge api_key=sk-live998877665544332211 retry_after=30s trace_id=tr-195763
+2026-12-12T14:46:03.436Z | ERROR | checkout-api | 504 Gateway Timeout calling upstream payment-proxy after 10782ms CircuitBreaker 'payment-gateway' state=OPEN req_id=req-893005
+2026-12-12T14:46:16.972Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T14:46:18.790Z | ERROR | checkout-api | 504 Gateway Timeout calling upstream payment-proxy after 10513ms CircuitBreaker 'payment-gateway' state=OPEN req_id=req-666211
+2026-12-12T14:46:53.979Z | INFO | auth-service | Token verified for session_id=sess_bdf4e62d role=customer latency=7ms
+2026-12-12T14:47:12.646Z | ERROR | payment-proxy | 429 Too Many Requests from upstream payment-bridge api_key=sk-live998877665544332211 retry_after=30s trace_id=tr-593355
+2026-12-12T14:47:15.489Z | ERROR | checkout-api | 504 Gateway Timeout calling upstream payment-proxy after 10691ms CircuitBreaker 'payment-gateway' state=OPEN req_id=req-976566
+2026-12-12T14:47:32.424Z | INFO | inventory-service | Stock reservation committed sku=SKU-6139 qty=2 warehouse=us-east-1
+2026-12-12T14:47:32.741Z | ERROR | api-gateway | 504 Gateway Timeout calling upstream payment-proxy after 10449ms CircuitBreaker 'payment-gateway' state=OPEN req_id=req-184349
+2026-12-12T14:47:38.835Z | INFO | order-service | Order created order_id=ORD-5349 user=shopper3@example.com status=CONFIRMED
+2026-12-12T14:48:34.877Z | ERROR | checkout-api | 504 Gateway Timeout calling upstream payment-proxy after 10668ms CircuitBreaker 'payment-gateway' state=OPEN req_id=req-563711
+2026-12-12T14:48:39.599Z | ERROR | payment-proxy | 429 Too Many Requests from upstream payment-bridge api_key=sk-live998877665544332211 retry_after=30s trace_id=tr-141797
+2026-12-12T14:48:45.993Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-503906
+2026-12-12T14:48:46.654Z | INFO | inventory-service | Stock reservation committed sku=SKU-9518 qty=2 warehouse=us-east-1
+2026-12-12T14:48:56.136Z | ERROR | api-gateway | 504 Gateway Timeout calling upstream payment-proxy after 10590ms CircuitBreaker 'payment-gateway' state=OPEN req_id=req-715643
+2026-12-12T14:49:02.732Z | ERROR | payment-proxy | 429 Too Many Requests from upstream payment-bridge api_key=sk-live998877665544332211 retry_after=30s trace_id=tr-901909
+2026-12-12T14:49:04.170Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=4228
+2026-12-12T14:49:07.340Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=6143
+2026-12-12T14:49:57.746Z | ERROR | api-gateway | 504 Gateway Timeout calling upstream payment-proxy after 10443ms CircuitBreaker 'payment-gateway' state=OPEN req_id=req-870214
+2026-12-12T14:49:59.800Z | ERROR | api-gateway | 504 Gateway Timeout calling upstream payment-proxy after 10285ms CircuitBreaker 'payment-gateway' state=OPEN req_id=req-290305
+2026-12-12T14:50:12.394Z | INFO | auth-service | Token verified for session_id=sess_3095eef6 role=customer latency=7ms
+2026-12-12T14:50:26.332Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=9308
+2026-12-12T14:51:11.864Z | INFO | inventory-service | Stock reservation committed sku=SKU-7211 qty=2 warehouse=us-east-1
+2026-12-12T14:51:53.192Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T14:52:28.544Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T14:52:50.200Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-418635
+2026-12-12T14:53:42.878Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=2389
+2026-12-12T14:53:50.748Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=9375
+2026-12-12T14:54:12.820Z | INFO | order-service | Order created order_id=ORD-6085 user=shopper15@example.com status=CONFIRMED
+2026-12-12T14:54:48.993Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=6491
+2026-12-12T14:55:39.202Z | INFO | order-service | Order created order_id=ORD-1757 user=shopper16@example.com status=CONFIRMED
+2026-12-12T14:55:40.554Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-905819
+2026-12-12T14:56:15.270Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T14:56:49.810Z | INFO | order-service | Order created order_id=ORD-1090 user=shopper49@example.com status=CONFIRMED
+2026-12-12T14:57:15.406Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=8611
+2026-12-12T14:57:51.129Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-916232
+2026-12-12T14:58:28.147Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=6198
+2026-12-12T14:58:29.432Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-227253
+2026-12-12T14:59:35.915Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T14:59:48.157Z | INFO | inventory-service | Stock reservation committed sku=SKU-8777 qty=2 warehouse=us-east-1
+2026-12-12T15:00:04.400Z | INFO | inventory-service | Stock reservation committed sku=SKU-4919 qty=2 warehouse=us-east-1
+2026-12-12T15:00:33.467Z | INFO | order-service | Order created order_id=ORD-5543 user=shopper50@example.com status=CONFIRMED
+2026-12-12T15:01:20.483Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=4841
+2026-12-12T15:01:24.541Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T15:02:13.249Z | INFO | auth-service | Token verified for session_id=sess_1ff0a55c role=customer latency=7ms
+2026-12-12T15:02:26.350Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=4505
+2026-12-12T15:03:17.643Z | ERROR | auth-service | 401 Unauthorized: JWT signature verification failed for kid=prod-key-2026-12 Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyLTQyOTAiLCJpc3MiOiJhdXRoLWlxIn0.dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk trace_id=tr-438977
+2026-12-12T15:03:19.521Z | ERROR | auth-service | 401 Unauthorized: JWT signature verification failed for kid=prod-key-2026-12 Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyLTQyOTAiLCJpc3MiOiJhdXRoLWlxIn0.dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk trace_id=tr-794769
+2026-12-12T15:03:21.679Z | ERROR | auth-service | 401 Unauthorized: JWT signature verification failed for kid=prod-key-2026-12 Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyLTQyOTAiLCJpc3MiOiJhdXRoLWlxIn0.dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk trace_id=tr-802685
+2026-12-12T15:03:22.798Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-998348
+2026-12-12T15:03:41.911Z | ERROR | auth-service | 401 Unauthorized: JWT signature verification failed for kid=prod-key-2026-12 Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyLTQyOTAiLCJpc3MiOiJhdXRoLWlxIn0.dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk trace_id=tr-953797
+2026-12-12T15:03:44.284Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-540552
+2026-12-12T15:04:07.274Z | ERROR | edge-proxy | 401 Unauthorized: invalid credentials burst for user=sec.audit5@corp-demo.io ip=198.51.100.51 attempts=12/min
+2026-12-12T15:04:08.279Z | ERROR | edge-proxy | 401 Unauthorized: invalid credentials burst for user=sec.audit13@corp-demo.io ip=198.51.100.113 attempts=12/min
+2026-12-12T15:04:17.180Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=4613
+2026-12-12T15:04:26.724Z | ERROR | edge-proxy | 401 Unauthorized: invalid credentials burst for user=sec.audit9@corp-demo.io ip=198.51.100.150 attempts=12/min
+2026-12-12T15:04:32.991Z | ERROR | edge-proxy | 401 Unauthorized: invalid credentials burst for user=sec.audit1@corp-demo.io ip=198.51.100.33 attempts=12/min
+2026-12-12T15:04:47.491Z | INFO | auth-service | Token verified for session_id=sess_99c8d2ab role=customer latency=7ms
+2026-12-12T15:05:03.734Z | ERROR | auth-service | 401 Unauthorized: JWT signature verification failed for kid=prod-key-2026-12 Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyLTQyOTAiLCJpc3MiOiJhdXRoLWlxIn0.dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk trace_id=tr-576919
+2026-12-12T15:05:22.799Z | ERROR | auth-service | 401 Unauthorized: JWT signature verification failed for kid=prod-key-2026-12 Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyLTQyOTAiLCJpc3MiOiJhdXRoLWlxIn0.dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk trace_id=tr-531641
+2026-12-12T15:05:31.346Z | ERROR | auth-service | 401 Unauthorized: JWT signature verification failed for kid=prod-key-2026-12 Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyLTQyOTAiLCJpc3MiOiJhdXRoLWlxIn0.dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk trace_id=tr-464863
+2026-12-12T15:05:42.609Z | INFO | inventory-service | Stock reservation committed sku=SKU-1475 qty=2 warehouse=us-east-1
+2026-12-12T15:05:53.697Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=7624
+2026-12-12T15:05:56.246Z | ERROR | auth-service | 401 Unauthorized: JWT signature verification failed for kid=prod-key-2026-12 Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyLTQyOTAiLCJpc3MiOiJhdXRoLWlxIn0.dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk trace_id=tr-639593
+2026-12-12T15:06:06.337Z | ERROR | edge-proxy | 401 Unauthorized: invalid credentials burst for user=sec.audit11@corp-demo.io ip=198.51.100.90 attempts=12/min
+2026-12-12T15:06:25.572Z | INFO | inventory-service | Stock reservation committed sku=SKU-9751 qty=2 warehouse=us-east-1
+2026-12-12T15:06:27.753Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T15:06:27.360Z | ERROR | edge-proxy | 401 Unauthorized: invalid credentials burst for user=sec.audit3@corp-demo.io ip=198.51.100.95 attempts=12/min
+2026-12-12T15:06:45.570Z | ERROR | edge-proxy | 401 Unauthorized: invalid credentials burst for user=sec.audit7@corp-demo.io ip=198.51.100.136 attempts=12/min
+2026-12-12T15:07:24.361Z | INFO | order-service | Order created order_id=ORD-3977 user=shopper4@example.com status=CONFIRMED
+2026-12-12T15:07:48.782Z | INFO | auth-service | Token verified for session_id=sess_66666f9f role=customer latency=7ms
+2026-12-12T15:08:05.109Z | INFO | inventory-service | Stock reservation committed sku=SKU-7906 qty=2 warehouse=us-east-1
+2026-12-12T15:08:14.923Z | INFO | inventory-service | Stock reservation committed sku=SKU-9837 qty=2 warehouse=us-east-1
+2026-12-12T15:09:15.576Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=1659
+2026-12-12T15:09:15.394Z | INFO | order-service | Order created order_id=ORD-1333 user=shopper40@example.com status=CONFIRMED
+2026-12-12T15:10:29.793Z | INFO | order-service | Order created order_id=ORD-2874 user=shopper37@example.com status=CONFIRMED
+2026-12-12T15:10:38.659Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=7043
+2026-12-12T15:11:10.261Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=2876
+2026-12-12T15:11:43.175Z | INFO | auth-service | Token verified for session_id=sess_a3676a02 role=customer latency=7ms
+2026-12-12T15:12:44.552Z | INFO | inventory-service | Stock reservation committed sku=SKU-4249 qty=2 warehouse=us-east-1
+2026-12-12T15:12:49.453Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-757711
+2026-12-12T15:13:02.701Z | INFO | auth-service | Token verified for session_id=sess_d85aca46 role=customer latency=7ms
+2026-12-12T15:13:04.406Z | INFO | auth-service | Token verified for session_id=sess_6eddbbbf role=customer latency=7ms
+2026-12-12T15:14:26.754Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T15:14:40.534Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-614013
+2026-12-12T15:15:34.806Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T15:15:46.356Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-582071
+2026-12-12T15:16:05.567Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T15:16:20.965Z | ERROR | recommendation-engine | GC pause exceeded 6049ms; JVM heap usage at 95% (3920MB/4096MB) pod=recommendation-engine-7d9f-394
+2026-12-12T15:16:29.409Z | CRITICAL | analytics-worker | OOMKilled: container exceeded memory limit 4096MiB (RSS=4092MiB) pod=analytics-worker-7d9f-195 exit_code=137
+2026-12-12T15:16:46.303Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-606983
+2026-12-12T15:16:55.493Z | ERROR | recommendation-engine | GC pause exceeded 3804ms; JVM heap usage at 99% (3920MB/4096MB) pod=recommendation-engine-7d9f-990
+2026-12-12T15:17:31.973Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T15:17:31.594Z | ERROR | recommendation-engine | GC pause exceeded 5785ms; JVM heap usage at 94% (3920MB/4096MB) pod=recommendation-engine-7d9f-129
+2026-12-12T15:17:36.209Z | INFO | auth-service | Token verified for session_id=sess_86f72255 role=customer latency=7ms
+2026-12-12T15:17:37.342Z | ERROR | recommendation-engine | GC pause exceeded 5692ms; JVM heap usage at 97% (3920MB/4096MB) pod=recommendation-engine-7d9f-155
+2026-12-12T15:18:15.490Z | ERROR | recommendation-engine | GC pause exceeded 5923ms; JVM heap usage at 96% (3920MB/4096MB) pod=recommendation-engine-7d9f-737
+2026-12-12T15:18:22.685Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-440802
+2026-12-12T15:18:38.467Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-370902
+2026-12-12T15:18:43.688Z | CRITICAL | recommendation-engine | OOMKilled: container exceeded memory limit 4096MiB (RSS=4092MiB) pod=recommendation-engine-7d9f-723 exit_code=137
+2026-12-12T15:19:05.402Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=1166
+2026-12-12T15:19:48.816Z | INFO | order-service | Order created order_id=ORD-7658 user=shopper32@example.com status=CONFIRMED
+2026-12-12T15:19:51.402Z | CRITICAL | recommendation-engine | OOMKilled: container exceeded memory limit 4096MiB (RSS=4092MiB) pod=recommendation-engine-7d9f-610 exit_code=137
+2026-12-12T15:19:54.122Z | ERROR | recommendation-engine | GC pause exceeded 4780ms; JVM heap usage at 99% (3920MB/4096MB) pod=recommendation-engine-7d9f-262
+2026-12-12T15:20:14.949Z | INFO | inventory-service | Stock reservation committed sku=SKU-1282 qty=2 warehouse=us-east-1
+2026-12-12T15:20:22.774Z | ERROR | recommendation-engine | GC pause exceeded 6056ms; JVM heap usage at 94% (3920MB/4096MB) pod=recommendation-engine-7d9f-665
+2026-12-12T15:20:31.505Z | INFO | order-service | Order created order_id=ORD-8800 user=shopper42@example.com status=CONFIRMED
+2026-12-12T15:20:43.381Z | ERROR | recommendation-engine | GC pause exceeded 5610ms; JVM heap usage at 94% (3920MB/4096MB) pod=recommendation-engine-7d9f-308
+2026-12-12T15:21:37.108Z | INFO | inventory-service | Stock reservation committed sku=SKU-4986 qty=2 warehouse=us-east-1
+2026-12-12T15:21:47.679Z | INFO | auth-service | Token verified for session_id=sess_7cedd15d role=customer latency=7ms
+2026-12-12T15:22:12.985Z | INFO | auth-service | Token verified for session_id=sess_c8a6171f role=customer latency=7ms
+2026-12-12T15:22:17.802Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T15:23:11.896Z | INFO | auth-service | Token verified for session_id=sess_c0ae8f08 role=customer latency=7ms
+2026-12-12T15:23:37.862Z | INFO | order-service | Order created order_id=ORD-8933 user=shopper18@example.com status=CONFIRMED
+2026-12-12T15:24:00.150Z | INFO | auth-service | Token verified for session_id=sess_5d6168bd role=customer latency=7ms
+2026-12-12T15:24:12.720Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-650121
+2026-12-12T15:25:03.863Z | INFO | analytics-worker | Flushed metrics batch size=500 partition=2 offset=3073
+2026-12-12T15:25:48.608Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T15:26:16.952Z | INFO | inventory-service | Stock reservation committed sku=SKU-6582 qty=2 warehouse=us-east-1
+2026-12-12T15:26:30.393Z | INFO | inventory-service | Stock reservation committed sku=SKU-1200 qty=2 warehouse=us-east-1
+2026-12-12T15:27:31.894Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-600935
+2026-12-12T15:27:51.918Z | INFO | api-gateway | GET /api/v2/catalog 200 OK latency=18ms req_id=req-705050
+2026-12-12T15:28:24.335Z | WARN | api-gateway | Slow upstream response on /api/v2/search latency=1240ms req_id=req-536390
+2026-12-12T15:28:35.721Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T15:29:06.921Z | INFO | recommendation-engine | Served personalized feed count=24 latency=41ms model=ranker-v3
+2026-12-12T15:29:19.460Z | INFO | inventory-service | Stock reservation committed sku=SKU-5871 qty=2 warehouse=us-east-1
